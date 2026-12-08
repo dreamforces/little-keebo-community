@@ -7,9 +7,6 @@ name: Publish
 # publish environment (main only) as the community identity, which may write only under community/.
 
 on:
-  pull_request:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
